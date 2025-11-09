@@ -1,0 +1,37 @@
+main {
+  background-image: url('../assets/images/Background_Contacts.png');
+  background-size: 200%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  width: 100%;
+  height: 100vh;
+  display: flex; 
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center; 
+  
+  border: 2px solid var(--red);
+
+}
+
+div {
+  border: 2px solid var(--red);
+  width: 1040px;
+  margin-top: 72px;
+}
+
+#title-md {
+  font: var(--title-md);
+  color: var(--gray-100);
+  margin-top: 8px;
+}
+
+#projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 32px;
+  width: 80%;
+}

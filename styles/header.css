@@ -1,0 +1,154 @@
+header {
+  background-image: url('../assets/images/Background_Intro.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+}
+
+nav{ 
+  width: 1040px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center; 
+  text-align: center;   
+  margin: 120px 163px;   
+}
+
+.avatar-wrapper {
+  position: relative; 
+  width: 120px; 
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid var(--red);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#avatar {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#code-symbol {
+  position: absolute;
+  width: 46px;
+  height: 46px;
+  right: -10px;    
+  bottom: -10px;   
+  border-radius: 50%;
+  z-index: 10;
+}
+
+#subtitle {
+  font: var(--subtitle);
+  color: var(--gray-300);
+  margin-top: 56px;
+}
+
+#title-lg {
+  font: var(--title-lg);
+  color: var(--gray-100);
+  margin-top: 8px;
+}
+
+#title-sm {
+  font: var(--text-sm);
+  color: var(--gray-300);
+  max-width: 680px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+span {
+  color: var(--red);
+}
+
+ul {
+  list-style: none;
+}
+
+.tech-list {
+  display: flex;
+  gap: 1rem;         
+  align-items: center;
+  margin-top: 80px;
+}
+
+.tech-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--gray-400);
+  font: var(--text-md);
+  color: var(--gray-200);
+  padding: 8px 16px;
+  border-radius: 999px;
+}
+
+.tech-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  mask-size: 100%;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+
+.github .tech-icon {
+  background-color: var(--gray-200);
+  mask-image: url('../assets/icons/GitHub.svg');
+  -webkit-mask-image: url('../assets/icons/GitHub.svg');
+}
+
+.html .tech-icon {
+  background-color: var(--red);
+  mask-image: url('../assets/icons/HTML.svg');
+  -webkit-mask-image: url('../assets/icons/HTML.svg');
+}
+
+.css .tech-icon {
+  background-color: var(--blue);
+  mask-image: url('../assets/icons/CSS.svg');
+  -webkit-mask-image: url('../assets/icons/CSS.svg');
+}
+
+.javascript .tech-icon {
+  background-color: var(--yellow);
+  mask-image: url('../assets/icons/JavaScript.svg');
+  -webkit-mask-image: url('../assets/icons/JavaScript.svg');
+}
+
+.react .tech-icon {
+  background-color: var(--blue);
+  mask-image: url('../assets/icons/React.svg');
+  -webkit-mask-image: url('../assets/icons/React.svg');
+}
+
+.nodejs .tech-icon {
+  background-color: var(--green);
+  mask-image: url('../assets/icons/Node.js.svg');
+  -webkit-mask-image: url('../assets/icons/Node.js.svg');
+}
+
+i.ph-caret-double-down {
+  color: var(--gray-300);
+  font-size: 32px;
+  margin-bottom: 57px;
+}
