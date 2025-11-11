@@ -1,0 +1,74 @@
+#services {
+  background-color: var(--gray-600);
+  background-size: 200%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  width: 100%;
+  min-height: 480px;
+  display: flex; 
+  flex-direction: column;
+  justify-content: flex-start; 
+  align-items: center; 
+  padding: 80px 20px;
+}
+
+.my-services {
+  width: 100%;
+  max-width: 1040px;
+  text-align: center;
+  margin-bottom: 56px;
+  margin-top: 88px;
+
+}
+
+.business-area{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  width: 888px;
+  height: 155px;
+  max-width: 1200px;
+  margin-bottom: 120px;
+}
+
+.service-card{
+  border-radius: 12px;
+  overflow: hidden;
+  width: 280px;
+  height: 155px;
+  padding: 12px;
+  border: 2px solid var(--gray-500);
+}
+
+.service-card i{
+  font-size: 48px;
+  margin: 20px 212px 20px 10px;
+}
+
+.service-card:nth-child(1) i {
+  color: var(--purple);
+}
+
+.service-card:nth-child(2) i {
+  color: var(--yellow);
+}
+
+.service-card:nth-child(3) i {
+  color: var(--green);
+}
+
+.service-card h3 {
+  font: var(--title-sm);
+  color: var(--gray-100);
+  margin: 20px 20px 8px 10px;
+}
+
+.service-card p {
+  font: var(--text-sm);
+  color: var(--gray-200);
+  margin: 0px 0px 0px 10px;
+
+}
+
