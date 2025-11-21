@@ -37,6 +37,12 @@ main {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
+  border: none;
+}
+
+#projects figure:hover {
+  border: 1.5px solid var(--gray-300);
+  transition: border 0.3s;
 }
   
 figure {
@@ -45,7 +51,9 @@ figure {
   background-color: var(--gray-400);
   width: 330px;
   height: 280px;
+  border: 1.5px solid transparent;
   padding: 12px 12px 112px 12px;
+  transition: border 0.3s ease;
 }
 
 .project-image {
